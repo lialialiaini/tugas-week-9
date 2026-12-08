@@ -1,0 +1,34 @@
+package Pertemuan9;
+
+import java.util.Scanner;
+
+public class no1 {
+    
+    static double luas(double panjang, double lebar) {
+        return panjang * lebar;
+    }
+
+    static double keliling(double panjang, double lebar) {
+        return 2 * (panjang + lebar);
+    }
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        double panjang, lebar;
+
+        System.out.println("=== PERSEGI PANJANG ===");
+
+        System.out.print("Masukkan panjang: ");
+        panjang = input.nextDouble();
+
+        System.out.print("Masukkan lebar: ");
+        lebar = input.nextDouble();
+
+        System.out.println("== HASIL PERHITUNGAN ==");
+        System.out.println("Luas      : " + luas(panjang, lebar));
+        System.out.println("Keliling  : " + keliling(panjang, lebar));
+
+        input.close();
+    }
+}
